@@ -1,0 +1,27 @@
+{
+  "name": "zimaogangsuyuan-frontend",
+  "version": "2.3.7",
+  "private": true,
+  "description": "自贸港跨境商品溯源与存证系统 · 监管控制台前端（Vue 3 + Vite）",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "start": "node ../backend/start.js",
+    "gateway": "node ../backend/gateway.js",
+    "node:n1": "node ../backend/node.js N1",
+    "node:n2": "node ../backend/node.js N2",
+    "node:n3": "node ../backend/node.js N3",
+    "node:n4": "node ../backend/node.js N4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "vue": "^3.5.47",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "vite": "^6.4.6"
+  }
+}

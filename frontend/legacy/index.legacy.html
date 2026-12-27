@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自贸港跨境商品溯源与存证系统 · 监管端</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="shell">
+
+  <header class="titlebar">
+    <div class="tb-brand">
+      <svg class="tb-mark" viewBox="0 0 16 16" aria-hidden="true">
+        <path d="M6.4 9.6 4.9 11.1a2.3 2.3 0 0 1-3.2-3.2l1.9-1.9a2.3 2.3 0 0 1 3.2 0"/>
+        <path d="M9.6 6.4 11.1 4.9a2.3 2.3 0 0 1 3.2 3.2l-1.9 1.9a2.3 2.3 0 0 1-3.2 0"/>
+        <path d="M5.8 10.2 10.2 5.8"/>
+      </svg>
+      <span class="tb-name">FTZ-TRACE</span>
+      <span class="tb-tag">监管端</span>
+    </div>
+
+    <div class="tb-mid">
+      <span class="crumb" id="crumb"></span>
+    </div>
+
+    <div class="tb-right">
+      <span class="net-pill" id="netPill"><i></i><span>连接中</span></span>
+      <span class="top-meta mono" id="topHeight">#—</span>
+      <span class="top-meta mono" id="topClock">--:--:--</span>
+      <span class="v-sep"></span>
+      <span class="user"><span class="avatar">王</span><span>wanght</span><span class="user-org">洋浦海关</span></span>
+    </div>
+  </header>
+
+  <div class="work">
+
+    <aside class="sidebar">
+      <div class="tree-hd">资源管理器</div>
+
+      <div class="tree-root">
+        <span class="caret open">▾</span>
+        <svg class="ico dir" viewBox="0 0 16 16"><path d="M1.7 4h4.2l1.2 1.5h7.2v7H1.7z"/></svg>
+        <span>ftz-trace</span>
+      </div>
+
+      <nav class="nav" id="nav">
+        <div class="nav-group">
+          <span class="caret open">▾</span>
+          <svg class="ico dir" viewBox="0 0 16 16"><path d="M1.7 4h4.2l1.2 1.5h7.2v7H1.7z"/></svg>
+          <span>监管业务</span>
+        </div>
+
+        <a class="nav-item" href="#/overview" data-view="overview">
+          <svg class="ico" viewBox="0 0 16 16"><path d="M4 1.8h4.6l3 3v9.4H4z"/><path d="M8.6 1.8v3h3"/></svg>
+          <span>运行总览</span>
+        </a>
+        <a class="nav-item" href="#/trace" data-view="trace">
+          <svg class="ico" viewBox="0 0 16 16"><path d="M4 1.8h4.6l3 3v9.4H4z"/><path d="M8.6 1.8v3h3"/></svg>
+          <span>商品溯源查询</span>
+          <em class="cnt" data-cnt="batches"></em>
+        </a>
+        <a class="nav-item" href="#/registry" data-view="registry">
+          <svg class="ico" viewBox="0 0 16 16"><path d="M4 1.8h4.6l3 3v9.4H4z"/><path d="M8.6 1.8v3h3"/></svg>
+          <span>批次档案</span>
+          <em class="cnt" data-cnt="registry"></em>
+        </a>
+        <a class="nav-item" href="#/ledger" data-view="ledger">
+          <svg class="ico" viewBox="0 0 16 16"><path d="M4 1.8h4.6l3 3v9.4H4z"/><path d="M8.6 1.8v3h3"/></svg>
+          <span>存证台账</span>
+          <em class="cnt" data-cnt="tx"></em>
+        </a>
+        <a class="nav-item" href="#/submit" data-view="submit">
+          <svg class="ico" viewBox="0 0 16 16"><path d="M4 1.8h4.6l3 3v9.4H4z"/><path d="M8.6 1.8v3h3"/></svg>
+          <span>存证上链登记</span>
+        </a>
+
+        <div class="nav-group">
+          <span class="caret open">▾</span>
+          <svg class="ico dir" viewBox="0 0 16 16"><path d="M1.7 4h4.2l1.2 1.5h7.2v7H1.7z"/></svg>
+          <span>链网运维</span>
+        </div>
+
+        <a class="nav-item" href="#/explorer" data-view="explorer">
+          <svg class="ico" viewBox="0 0 16 16"><path d="M4 1.8h4.6l3 3v9.4H4z"/><path d="M8.6 1.8v3h3"/></svg>
+          <span>区块浏览</span>
+          <em class="cnt" data-cnt="blocks"></em>
+        </a>
+        <a class="nav-item" href="#/nodes" data-view="nodes">
+          <svg class="ico" viewBox="0 0 16 16"><path d="M4 1.8h4.6l3 3v9.4H4z"/><path d="M8.6 1.8v3h3"/></svg>
+          <span>节点监控</span>
+          <em class="cnt" data-cnt="nodes"></em>
+        </a>
+      </nav>
+
+      <div class="side-foot">
+        <div class="side-foot-hd">联盟节点</div>
+        <div id="nodeMini"></div>
+        <div class="side-ver">
+          <span id="sideVer">v2.3.7</span>
+          <span id="sideChain" class="mono">HNFTP-TRACE-1</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="masthead">
+        <div class="mh-l">
+          <h1 class="mh-name">自贸港跨境商品溯源与存证系统</h1>
+          <span class="mh-sep"></span>
+          <span class="mh-en">FTZ · CROSS-BORDER COMMODITY TRACEABILITY &amp; NOTARY CHAIN</span>
+        </div>
+        <div class="mh-r">
+          <span class="mh-kv"><i>版本</i><b class="mono" id="mhVer">v2.3.7</b></span>
+          <span class="mh-kv"><i>链标识</i><b class="mono" id="mhChain">HNFTP-TRACE-1</b></span>
+          <span class="mh-kv"><i>联盟节点</i><b class="mono" id="mhNodes">—</b></span>
+        </div>
+      </div>
+      <div class="content" id="view"></div>
+    </main>
+
+  </div>
+
+  <footer class="statusbar">
+    <div class="sb-l">
+      <span class="sb-item" id="sbChain">HNFTP-TRACE-1</span>
+      <span class="sb-item" id="sbHeight">#—</span>
+      <span class="sb-item" id="sbTx">存证 —</span>
+      <span class="sb-item" id="sbNodes">节点 —</span>
+    </div>
+    <div class="sb-r">
+      <span class="sb-item" id="sbMined">出块 —</span>
+      <span class="sb-item" id="sbConsist">一致性 —</span>
+      <span class="sb-item">PoW · 难度 4</span>
+      <span class="sb-item">UTF-8</span>
+    </div>
+  </footer>
+
+</div>
+
+<div class="mask" id="mask"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"></aside>
+<div class="toasts" id="toasts"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>
