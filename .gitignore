@@ -1,9 +1,8 @@
 # 运行时数据（节点账本 N1-N4.json 与业务档案 registry.json，启动后自动生成）
 backend/data/
 
-# 前端依赖与构建产物
+# 前端依赖（构建产物 frontend/dist 需一并提交，下载即可直接运行）
 frontend/node_modules/
-frontend/dist/
 
 # 临时文件与调试产物
 *.tmp

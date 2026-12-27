@@ -1,6 +1,6 @@
 @echo off
-chcp 65001 >nul
-title 自贸港存证 · N1 洋浦港主节点 (7001)
+setlocal
+title FTZ Trace - N1 Yangpu Port Node (7001)
 cd /d "%~dp0"
 set NODE_OPTIONS=
 set "NODE_BIN=node"
@@ -8,5 +8,5 @@ if exist "%ProgramFiles%\nodejs\node.exe" set "NODE_BIN=%ProgramFiles%\nodejs\no
 
 "%NODE_BIN%" node.js N1
 echo.
-echo N1 节点已退出。
-pause
+echo N1 node stopped. Press any key to close this window...
+pause >nul

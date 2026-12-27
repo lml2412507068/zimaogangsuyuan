@@ -1,6 +1,6 @@
 @echo off
-chcp 65001 >nul
-title 自贸港跨境商品溯源与存证系统
+setlocal
+title FTZ Trace and Notary System
 cd /d "%~dp0"
 set NODE_OPTIONS=
 set "NODE_BIN=node"
@@ -8,5 +8,5 @@ if exist "%ProgramFiles%\nodejs\node.exe" set "NODE_BIN=%ProgramFiles%\nodejs\no
 
 "%NODE_BIN%" start.js
 echo.
-echo 服务已退出（正常停止请按 Ctrl+C）。
-pause
+echo Service stopped. Press any key to close this window...
+pause >nul
